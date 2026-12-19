@@ -13,7 +13,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="page">
 <header class="toolbar">
-<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="#research">Research</a><a href="publications.html">Publications</a></nav>
+<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="#highlights">Highlights</a><a href="publications.html">Publications</a></nav>
 <button id="theme-toggle" type="button" hidden>Switch theme</button>
 </header>
 <main id="main">
@@ -32,42 +32,15 @@
 </div>
 <div class="portrait" style="aspect-ratio:4/5;overflow:hidden"><img src="profile-2026-bb3e0f16.webp" alt="Farzad Vatandoust" width="2048" height="1536" style="display:block;width:100%;height:100%;object-fit:cover;object-position:65% 75%;transform:scale(1.8);transform-origin:65% 80%"></div>
 </section>
-<section class="section" aria-labelledby="highlights-title">
+<section class="section" id="highlights" aria-labelledby="highlights-title">
 <h2 id="highlights-title">Highlights</h2>
 <div class="highlights">
-<a href="#capability"><strong>Manufacturing capability</strong><span>Learning from produced parts</span></a>
-<a href="#planning"><strong>Process planning</strong><span>From geometry to operations</span></a>
-<a href="#paths"><strong>Machining paths</strong><span>Planning with reinforcement learning</span></a>
+<div class="highlight" style="padding:15px 0;border-top:2px solid var(--rule)"><strong>Manufacturing capability</strong><span>Learning from produced parts</span></div>
+<div class="highlight" style="padding:15px 0;border-top:2px solid var(--rule)"><strong>Process planning</strong><span>From geometry to operations</span></div>
+<div class="highlight" style="padding:15px 0;border-top:2px solid var(--rule)"><strong>Machining paths</strong><span>Planning with reinforcement learning</span></div>
 </div>
 </section>
-<section class="section" id="research" aria-labelledby="research-title">
-<h2 id="research-title">Research</h2>
-<p>I am interested in connecting machine learning with geometry, manufacturing knowledge, and production data to support manufacturing decisions.</p>
-<article class="research-entry" id="capability">
-<div class="topic" aria-hidden="true">Geometry<br>+ production data</div>
-<div><h3>Learning manufacturing capabilities from production data</h3>
-<p class="meta">Capability modeling · B-Rep graphs · One-class learning</p>
-<p>Modeling a machine's demonstrated capabilities from successfully produced parts. I study representations that combine part geometry with face-level quality requirements to support capability assessment and supplier selection.</p></div>
-</article>
-<article class="research-entry" id="planning">
-<div class="topic" aria-hidden="true">Part geometry<br>to process plan</div>
-<div><h3>Automated manufacturing process planning</h3>
-<p class="meta">Graph-to-sequence learning · CAD/CAM</p>
-<p>Learning from historical process plans to connect attributed part geometry with operation sequences, face assignments, tool requirements, and machining parameters.</p></div>
-</article>
-<article class="research-entry" id="paths">
-<div class="topic" aria-hidden="true">Coverage<br>+ machining time</div>
-<div><h3>Reinforcement learning for machining path planning</h3>
-<p class="meta">Reinforcement learning · Pocket machining · Generalization</p>
-<p>Investigating whether a single policy can plan efficient tool paths across different pocket geometries. This work evaluates coverage, machining time, and generalization to unseen pockets against conventional planning strategies.</p></div>
-</article>
-<article class="research-entry" id="reconstruction">
-<div class="topic" aria-hidden="true">Machine telemetry<br>to geometry</div>
-<div><h3>Reconstructing machined geometry from machine telemetry</h3>
-<p class="meta">OPC UA · Material removal · Geometric validation</p>
-<p>Using machine position data to reconstruct material removal and compare the resulting geometry with measurements. This work examines how telemetry sampling affects reconstruction accuracy.</p></div>
-</article>
-</section>
+
 <section class="section" id="publications" aria-labelledby="publications-title">
 <h2 id="publications-title">Selected publications</h2>
 <p><a href="publications.html">View publication list</a></p>
